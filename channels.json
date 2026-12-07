@@ -386,36 +386,6 @@
   "q": 540
  },
  {
-  "id": "Aflam.sa",
-  "name": "أفلام",
-  "cats": [
-   "movies"
-  ],
-  "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
-  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/aflam.png",
-  "q": 1080
- },
- {
-  "id": "MoviesAction.sa",
-  "name": "Movies Action",
-  "cats": [
-   "movies"
-  ],
-  "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
-  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/movies-action.png",
-  "q": 1080
- },
- {
-  "id": "MoviesThriller.sa",
-  "name": "Movies Thriller",
-  "cats": [
-   "movies"
-  ],
-  "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
-  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/movies-thriller.png",
-  "q": 1080
- },
- {
   "id": "MovieSphere.us",
   "name": "MovieSphere",
   "cats": [
@@ -446,13 +416,43 @@
   "q": 720
  },
  {
-  "id": "MyTimeMovieNetwork.us",
-  "name": "MyTime Movie Network",
+  "id": "MixHollywood.eg",
+  "name": "Mix Hollywood",
   "cats": [
    "movies"
   ],
-  "url": "https://mytime-tcl.amagi.tv/playlist.m3u8",
-  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/mytime.png",
-  "q": 1080
+  "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/mix-hollywood.png",
+  "q": 360
+ },
+ {
+  "id": "SonyMovies.us",
+  "name": "Sony Movies",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/sony-movies.png",
+  "q": 720
+ },
+ {
+  "id": "24HourFreeMovies.us",
+  "name": "24 Hour Free Movies",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/24-hour-free-movies.png",
+  "q": 720
+ },
+ {
+  "id": "GravitasMovies.us",
+  "name": "Gravitas Movies",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/gravitas-movies.png",
+  "q": 360
  }
 ]
