@@ -31,5 +31,5 @@ $("#m3uFile").onchange=async e=>{const f=e.target.files[0];if(f)await addList(aw
 $("#m3uClear").onclick=e=>{e.preventDefault();mine=[];ss("mine",mine);load();render();$("#m3uMsg").textContent="انحذفت قوائمك."};
 let base=[];function load(){all=[...base,...mine]}
 $("#cats").innerHTML=CATS.map(([k,n])=>`<button data-c="${k}">${n}</button>`).join("");$("#cats").onclick=e=>{if(e.target.dataset.c){cat=e.target.dataset.c;render()}};
-fetch("channels.json").then(r=>r.json()).then(j=>{base=j;load();render();const p=new URLSearchParams(location.search).get("c");if(p){const c=all.find(x=>x.id===p);c&&play(c)}});
+window.startApp=()=>fetch("channels.json").then(r=>r.json()).then(j=>{base=j;load();render();const p=new URLSearchParams(location.search).get("c");if(p){const c=all.find(x=>x.id===p);c&&play(c)}});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");

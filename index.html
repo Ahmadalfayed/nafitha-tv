@@ -3,9 +3,9 @@
 <meta name="theme-color" content="#0b0e1a"><title>نافذة — تلفزيون مباشر</title>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"></head><body class="locked"><div id="auth" hidden></div>
 <header><div class="brand"><img src="icon.svg" alt=""><div><b>نافذة</b><small>تلفزيون مباشر</small></div></div>
-<input id="q" type="search" placeholder="ابحث عن قناة…"><button id="addBtn" class="ghost" title="إضافة قائمة">＋ قائمتي</button></header>
+<input id="q" type="search" placeholder="ابحث عن قناة…"><button id="addBtn" class="ghost" title="إضافة قائمة">＋ قائمتي</button><span id="who" class="who"></span><button id="logout" class="ghost" title="تسجيل الخروج">خروج</button></header>
 <nav id="cats"></nav>
 <section id="recentWrap"><h2>شاهدت مؤخراً</h2><div id="recent" class="row"></div></section>
 <main id="grid" class="grid"></main>
@@ -16,4 +16,4 @@
 <p class="note">أنت مسؤول عن محتوى القوائم اللي تضيفها. التطبيق ما يوفر أي قنوات مدفوعة.</p>
 <input id="m3uUrl" type="url" placeholder="رابط القائمة https://…m3u"><label class="file">أو اختر ملف<input id="m3uFile" type="file" accept=".m3u,.m3u8,audio/x-mpegurl"></label>
 <div class="acts"><button id="m3uAdd" value="add">إضافة</button><button id="m3uClear" value="clr" class="ghost">حذف قوائمي</button><button value="x" class="ghost">إغلاق</button></div><p id="m3uMsg"></p></form></dialog>
-<script src="hls.min.js"></script><script src="app.js"></script></body></html>
+<script src="hls.min.js"></script><script src="app.js"></script><script src="auth.js"></script></body></html>
