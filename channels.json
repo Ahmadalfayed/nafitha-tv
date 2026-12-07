@@ -364,5 +364,95 @@
   "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
   "logo": "https://i.imgur.com/1omi7p8.png",
   "q": 1080
+ },
+ {
+  "id": "RotanaCinemaKSA.sa",
+  "name": "روتانا سينما",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/rotana-cinema.png",
+  "q": 540
+ },
+ {
+  "id": "RotanaClassic.sa",
+  "name": "روتانا كلاسيك",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/rotana-classic.png",
+  "q": 540
+ },
+ {
+  "id": "Aflam.sa",
+  "name": "أفلام",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/aflam.png",
+  "q": 1080
+ },
+ {
+  "id": "MoviesAction.sa",
+  "name": "Movies Action",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/movies-action.png",
+  "q": 1080
+ },
+ {
+  "id": "MoviesThriller.sa",
+  "name": "Movies Thriller",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/movies-thriller.png",
+  "q": 1080
+ },
+ {
+  "id": "MovieSphere.us",
+  "name": "MovieSphere",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/moviesphere.png",
+  "q": 1080
+ },
+ {
+  "id": "MaverickBlackCinema.us",
+  "name": "Maverick Black Cinema",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/maverick-black-cinema.png",
+  "q": 1080
+ },
+ {
+  "id": "ARTFLIXMovieClassics.us",
+  "name": "ARTFLIX Movie Classics",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/artflix.png",
+  "q": 720
+ },
+ {
+  "id": "MyTimeMovieNetwork.us",
+  "name": "MyTime Movie Network",
+  "cats": [
+   "movies"
+  ],
+  "url": "https://mytime-tcl.amagi.tv/playlist.m3u8",
+  "logo": "https://ahmadalfayed.github.io/nafitha-tv/logos/mytime.png",
+  "q": 1080
  }
 ]

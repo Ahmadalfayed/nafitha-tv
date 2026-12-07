@@ -1,4 +1,4 @@
-const CATS=[["all","الكل"],["fav","⭐ المفضلة"],["kuwait","🇰🇼 الكويت"],["news","أخبار"],["gulf","الخليج"],["sports","رياضة"],["kids","أطفال"],["religious","قرآن ودين"],["docs","وثائقي"],["mine","قوائمي"]];
+const CATS=[["all","الكل"],["fav","⭐ المفضلة"],["kuwait","🇰🇼 الكويت"],["news","أخبار"],["gulf","الخليج"],["sports","رياضة"],["kids","أطفال"],["movies","🎬 أفلام"],["religious","قرآن ودين"],["docs","وثائقي"],["mine","قوائمي"]];
 const $=s=>document.querySelector(s);let all=[],cat="all",hls=null,cur=null,retries=0;
 const ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};const ss=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 let favs=ls("favs",[]),recent=ls("recent",[]),mine=ls("mine",[]);
